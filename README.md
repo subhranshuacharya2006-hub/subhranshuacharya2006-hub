@@ -133,13 +133,14 @@ me = SubhranshuAcharya()
 
 ---
 
+
 <div align="center">
 
-# `05` — CONTRIBUTION ACTIVITY
+### 📈 EVERY COMMIT TELLS A STORY
 
-### 📈 Every commit tells a story.
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=subhranshuacharya2006-hub&bg_color=0D1117&color=70A5FD&line=BF91F3&point=00D9FF&area=true&area_color=35106B&hide_border=true&custom_title=MY%20CODING%20ACTIVITY" alt="GitHub Activity Graph"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=subhranshuacharya2006-hub&bg_color=0D1117&color=70A5FD&line=BF91F3&point=00D9FF&area=true&area_color=35106B&hide_border=true&custom_title=MY%20CODING%20ACTIVITY"/>
+</div>
 
 ### 🐍 THE CONTRIBUTION SNAKE
 
